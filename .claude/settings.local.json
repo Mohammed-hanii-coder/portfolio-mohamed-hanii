@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp 'C:/Users/nille-store/Pictures/Saved Pictures/Screenshot 2026-06-27 131643.png' 'e:/port mohamed hanii/portfolio/public/projects/eduresource-1.png')",
+      "Bash(cp 'C:/Users/nille-store/Pictures/Saved Pictures/Screenshot 2026-06-27 130618.png' 'e:/port mohamed hanii/portfolio/public/projects/eduresource-2.png')",
+      "Bash(cp 'C:/Users/nille-store/Pictures/Saved Pictures/Screenshot 2026-06-27 131450.png' 'e:/port mohamed hanii/portfolio/public/projects/eduresource-3.png')",
+      "Bash(cp 'C:/Users/nille-store/Pictures/Saved Pictures/Screenshot 2026-06-27 131523.png' 'e:/port mohamed hanii/portfolio/public/projects/eduresource-4.png')",
+      "Bash(cp 'C:/Users/nille-store/Pictures/Saved Pictures/Screenshot 2026-06-27 131548.png' 'e:/port mohamed hanii/portfolio/public/projects/eduresource-5.png')"
+    ]
+  }
+}
